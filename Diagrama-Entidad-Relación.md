@@ -1,1 +1,1 @@
-![Diagrama E/R](https://drive.google.com/file/d/0B8c5B6RPrg-_NlFpZnV0Z1RFbzBqY1ZiZG85cWtuTGVxbGhR/edit?usp=sharing)
+![Diagrama E/R](https://429e6e0a-a-62cb3a1a-s-sites.googlegroups.com/site/frditlabs/SCADT-ER.PNG?attachauth=ANoY7cpyBX67sXuWkKLJnIBTUp8MIb_Lok-N61ZLwM7SncQZxGY4e4cRoT-_C1acgIUosa1WpaPiw5VqyO_R4paWkuXZxI-dhUiuCCi2q9KGxGVlc0KsIzoiqv3vakBJ8PZ5pDX27xhtqjuTOSJmnFGnqr91Dey5xoalqfisAmzVArNtPDonPpW9e4iDrNYOB8jMkoaO7VmG7bhVBVLoUKLFhHCByJMvOw%3D%3D&attredirects=0)
